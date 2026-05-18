@@ -1,0 +1,85 @@
+body {
+	font-size: 20px; 
+	font-family: 'Montserrat', sans-serif;
+}
+.all .links-wrapper ul li a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f105";
+    padding-left: 10px;
+}
+.all .links-wrapper ul li a {
+	color: #06c;
+	text-decoration: none;
+}
+.second {
+	background-image: url("../images/home/iphone11-pro-bg.jpg");
+    height: 580px;
+    background-position: center;
+	background-repeat: no-repeat;
+    background-size: cover;
+}
+.third{
+    background-image: url("../images/home/iphone11-bg.jpg");
+    height: 560px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.fourth .left-side{
+    background-image:  url("../images/home/watch-series-5.jpg");
+    height: 560px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.fourth .right-side{
+    background-image:  url("../images/home/apple-card.jpg"); 
+    height: 560px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.fifth .left-side{
+    background-image:  url("../images/home/apple-tv-background.jpg"); 
+    height: 560px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.fifth .right-side{
+    background-image:  url("../images/home/air-pods.jpg"); 
+	color: white; 
+    background-color: black;
+	background-size: initial;
+	background-position: bottom;
+    height: 560px;
+}
+.fifth-heghlight .right-side a:hover{
+        color:#06c;
+}
+.sixth .left-side{
+
+background-image:  url("../images/home/macbook-pro.jpg"); 
+height: 560px;
+	background-size: initial;
+	background-position: bottom;
+    background-repeat: no-repeat;
+}
+.sixth .right-side{
+    background-image:  url("../images/home/new-ipad.jpg"); 
+    height: 560px;
+    background-position: center;
+    background-size: cover;
+}
+
+.tvshow-logo-wraper {
+	padding: 180px 0 200px;
+}
+.watch-more-wrapper a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f144";
+    padding-left: 15px;
+}
